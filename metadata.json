@@ -1,0 +1,6 @@
+{
+  "name": "EcoSync",
+  "description": "Smart home energy and water resource dashboard powered by the Luminous Engine for real-time appliance monitoring, usage analytics, and automated grid optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
